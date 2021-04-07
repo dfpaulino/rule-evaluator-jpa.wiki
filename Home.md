@@ -1,7 +1,10 @@
 # API Specification
-## create/update rules
+# create/update rules
+## Get Create Delete rules
 [Rule API](https://github.com/dfpaulino/rule-evaluator-jpa/wiki/Rule-API)
-## evaluate rules
+## Get Create Update Delete Get groups
 [Group API](https://github.com/dfpaulino/rule-evaluator-jpa/wiki/Groups-API)
-## reload rules
+## Get Create Update Delete predicates
+
+# reload rules
 
