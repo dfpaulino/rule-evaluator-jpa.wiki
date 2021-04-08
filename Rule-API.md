@@ -4,10 +4,10 @@ If you require to update a predicate then you can update the predicate refer to 
 If you require to add/remove a group, then refor to the Group API
 
 ## Create 
-URI:/rules/
-Method:POST
-Headers: application/json
-`
+**URI:**/rules/
+**Method:**POST
+**Headers:* application/json
+
 {
    "name":"Rule_2",
    "priority":1,
@@ -51,7 +51,7 @@ Headers: application/json
       ]
     }
 }
-`
+
 
 ## Delete
 
