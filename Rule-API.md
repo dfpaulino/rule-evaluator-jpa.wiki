@@ -8,31 +8,30 @@ If you require to add/remove a group, then refor to the Group API
 **Method:**POST
 **Headers:* application/json
 
-
- {
-   "name":"Rule_2",
-   "priority":1,
-   "groupComposite":{
-      "logicalOperation":"OR",
-      "groupComposites":[
-         {
-            "logicalOperation":"AND",
-            "predicateLeaves":[
-               {
-                  "type":"string",
-                  "operation":"EQ",
-                  "tag":"liquid",
-                  "value":"water"
-               },
-               {
-                  "type":"long",
-                  "operation":"GTE",
-                  "tag":"amount",
-                  "value":"1000000"
-               }
-            ]
-         },
-         {
+          {
+            "name":"Rule_2",
+            "priority":1,
+            "groupComposite":{
+            "logicalOperation":"OR",
+            "groupComposites":[
+             {
+               "logicalOperation":"AND",
+               "predicateLeaves":[
+                 {
+                    "type":"string",
+                    "operation":"EQ",
+                    "tag":"liquid",
+                    "value":"water"
+                 },
+                 {
+                    "type":"long",
+                    "operation":"GTE",
+                    "tag":"amount",
+                    "value":"1000000"
+                }
+              ]
+           },
+           {
             "logicalOperation":"AND",
             "predicateLeaves":[
                {
@@ -47,11 +46,11 @@ If you require to add/remove a group, then refor to the Group API
                   "tag":"age",
                   "value":"18"
                }
-            ]
-         }
-      ]
-    }
-}
+             ]
+          }
+       ]
+     }
+   }
 
 
 
