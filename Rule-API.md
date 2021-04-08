@@ -8,7 +8,9 @@ If you require to add/remove a group, then refor to the Group API
 **Method:**POST
 **Headers:* application/json
 
-> {
+``
+
+ {
    "name":"Rule_2",
    "priority":1,
    "groupComposite":{
