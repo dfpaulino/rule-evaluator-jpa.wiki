@@ -1,4 +1,14 @@
 # API Specification
+You can use the openApi v3 api specification by
+
+[http://localhost:8080/v3/api-docs.yaml](http://localhost:8080/v3/api-docs.yaml)
+
+or use the Swagger UI to view all API available
+
+[http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
+
+Bellow We provide some payload examples for each APi
+
 # create/update rules
 ## Get Create Delete rules
 [Rule API](https://github.com/dfpaulino/rule-evaluator-jpa/wiki/Rule-API)
