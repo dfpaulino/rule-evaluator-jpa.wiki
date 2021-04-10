@@ -1,6 +1,9 @@
 # Add Group to parent group
 add a group to the groupList of an already existent group (parent)
 
+**URI**  /groups/{id}
+**Method** POST
+
 **Request Body**
 
 
@@ -177,10 +180,155 @@ The response will be the representation of the group parent after the update
 
 
 # Delete Predicate from Group
+**URI**  /groups/{id}/predicate/{predicateId}
+**Method** DELETE
+
+**Response Body**
+
+```
+{
+  "logicalOperation": "AND",
+  "groups": {},
+  "predicates": {
+    "_embedded": {
+      "predicateLeafList": [
+        {
+          "id": 3,
+          "createTime": "2021-04-10T17:07:44.777+00:00",
+          "updateTime": null,
+          "type": "string",
+          "operation": "EQ",
+          "tag": "tagStr2",
+          "value": "water",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/3"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/3"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "createTime": "2021-04-10T17:07:44.779+00:00",
+          "updateTime": null,
+          "type": "long",
+          "operation": "GTE",
+          "tag": "tag2",
+          "value": "999999999999999",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/4"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/4"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/groups/3"
+    }
+  }
+}
+```
 
 
 # Add Predicate to Group
 
+**URI** /groups/{id}/predicate
+**METHOD** POST
+
+**Request Body**
+
+```
+{
+  "type": "string",
+  "operation": "EQ",
+  "tag": "string",
+  "value": "string"
+}
+
+```
+
+**Response Body**
+
+```
+{
+  "logicalOperation": "AND",
+  "groups": {},
+  "predicates": {
+    "_embedded": {
+      "predicateLeafList": [
+        {
+          "id": 3,
+          "createTime": "2021-04-10T17:07:44.777+00:00",
+          "updateTime": null,
+          "type": "string",
+          "operation": "EQ",
+          "tag": "tagStr2",
+          "value": "water",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/3"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/3"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "createTime": "2021-04-10T17:07:44.779+00:00",
+          "updateTime": null,
+          "type": "long",
+          "operation": "GTE",
+          "tag": "tag2",
+          "value": "999999999999999",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/4"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/4"
+            }
+          }
+        },
+        {
+          "id": 6,
+          "createTime": "2021-04-10T18:48:24.456+00:00",
+          "updateTime": null,
+          "type": "string",
+          "operation": "EQ",
+          "tag": "string",
+          "value": "string",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/0"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/0"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/groups/3"
+    },
+    "deleteChildGroup": {
+      "href": "http://localhost:8080/groups/0/group/3"
+    }
+  }
+}
+
+```
 
 # Get Group by Id
 get the complete definition for a group id
