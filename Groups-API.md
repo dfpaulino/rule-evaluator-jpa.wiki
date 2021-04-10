@@ -1,4 +1,13 @@
-# Add Group to parent group
+# Group API
+
+[Add Group to Parent Group](#AddGroupToParentGroup)
+[Delete Child Group](#DeleteChildGroup)
+[Delete Predicate From Group](#DeletePredicateFromGroup)
+[Add Predicate To Group](#AddPredicateToGroup)
+[Get Group by Id](#GetGroupById)
+
+
+## AddGroupToParentGroup
 add a group to the groupList of an already existent group (parent)
 
 **URI**  /groups/{id}
@@ -117,7 +126,7 @@ The response body will contail the full structure of the parent group (after the
 
 ```
 
-# Delete child group
+## DeleteChildGroup
 delete a group from the groupList of an already existent group (parent)
 
 **URI:**  /groups/{parentId}/group/{childId}
@@ -179,7 +188,7 @@ The response will be the representation of the group parent after the update
 ```
 
 
-# Delete Predicate from Group
+## DeletePredicateFromGroup
 **URI**  /groups/{id}/predicate/{predicateId}
 **Method** DELETE
 
@@ -238,7 +247,7 @@ The response will be the representation of the group parent after the update
 ```
 
 
-# Add Predicate to Group
+## AddPredicateToGroup
 
 **URI** /groups/{id}/predicate
 **METHOD** POST
@@ -330,7 +339,7 @@ The response will be the representation of the group parent after the update
 
 ```
 
-# Get Group by Id
+## GetGroupById
 get the complete definition for a group id
 
 **URI:** /groups/{id}
