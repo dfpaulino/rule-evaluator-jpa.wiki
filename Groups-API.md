@@ -117,5 +117,104 @@ The response body will contail the full structure of the parent group (after the
 # Delete child group
 delete a group from the groupList of an already existent group (parent)
 
+**URI:**  /groups/{parentId}/group/{childId}
+**Method:** DELETE
+
 # Get Group by Id
 get the complete definition for a group id
+
+**URI:** /groups/{id}
+
+**Response Body **
+```
+{
+  "logicalOperation": "AND",
+  "groups": {
+    "_embedded": {
+      "groupCompositeRepresentationModelList": [
+        {
+          "logicalOperation": "AND",
+          "groups": {},
+          "predicates": {
+            "_embedded": {
+              "predicateLeafList": [
+                {
+                  "id": 5,
+                  "createTime": "2021-04-10T17:55:22.708+00:00",
+                  "updateTime": null,
+                  "type": "integer",
+                  "operation": "EQ",
+                  "tag": "age",
+                  "value": "40",
+                  "_links": {
+                    "self": {
+                      "href": "http://localhost:8080/predicates/5"
+                    },
+                    "deletePredicate": {
+                      "href": "http://localhost:8080/groups/4/predicate/5"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/groups/4"
+            },
+            "deleteChildGroup": {
+              "href": "http://localhost:8080/groups/3/group/4"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "predicates": {
+    "_embedded": {
+      "predicateLeafList": [
+        {
+          "id": 3,
+          "createTime": "2021-04-10T17:07:44.777+00:00",
+          "updateTime": null,
+          "type": "string",
+          "operation": "EQ",
+          "tag": "tagStr2",
+          "value": "water",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/3"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/3"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "createTime": "2021-04-10T17:07:44.779+00:00",
+          "updateTime": null,
+          "type": "long",
+          "operation": "GTE",
+          "tag": "tag2",
+          "value": "999999999999999",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/4"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/4"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/groups/3"
+    }
+  }
+}
+
+```
