@@ -1,9 +1,13 @@
 # Group API
 
 [Add Group to Parent Group](#AddGroupToParentGroup)
+
 [Delete Child Group](#DeleteChildGroup)
+
 [Delete Predicate From Group](#DeletePredicateFromGroup)
+
 [Add Predicate To Group](#AddPredicateToGroup)
+
 [Get Group by Id](#GetGroupById)
 
 
