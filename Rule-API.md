@@ -12,42 +12,42 @@ If you require to add/remove a group, then refor to the Group API
             "name":"Rule_2",
             "priority":1,
             "groupComposite":{
-            "logicalOperation":"OR",
-            "groupComposites":[
+              "logicalOperation":"OR",
+              "groupComposites":[
+               {
+                 "logicalOperation":"AND",
+                 "predicateLeaves":[
+                   {
+                      "type":"string",
+                      "operation":"EQ",
+                      "tag":"liquid",
+                      "value":"water"
+                   },
+                   {
+                      "type":"long",
+                      "operation":"GTE",
+                      "tag":"amount",
+                      "value":"1000000"
+                  }
+                ]
+             },
              {
-               "logicalOperation":"AND",
-               "predicateLeaves":[
+              "logicalOperation":"AND",
+              "predicateLeaves":[
                  {
                     "type":"string",
                     "operation":"EQ",
-                    "tag":"liquid",
-                    "value":"water"
+                    "tag":"season",
+                    "value":"spring"
                  },
                  {
-                    "type":"long",
+                    "type":"integer",
                     "operation":"GTE",
-                    "tag":"amount",
-                    "value":"1000000"
-                }
-              ]
-           },
-           {
-            "logicalOperation":"AND",
-            "predicateLeaves":[
-               {
-                  "type":"string",
-                  "operation":"EQ",
-                  "tag":"season",
-                  "value":"spring"
-               },
-               {
-                  "type":"integer",
-                  "operation":"GTE",
-                  "tag":"age",
-                  "value":"18"
-               }
-             ]
-          }
+                    "tag":"age",
+                    "value":"18"
+                 }
+               ]
+            }
        ]
      }
    }
