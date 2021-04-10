@@ -120,6 +120,68 @@ delete a group from the groupList of an already existent group (parent)
 **URI:**  /groups/{parentId}/group/{childId}
 **Method:** DELETE
 
+The response will be the representation of the group parent after the update
+**Response Body**
+```
+{
+  "logicalOperation": "AND",
+  "groups": {},
+  "predicates": {
+    "_embedded": {
+      "predicateLeafList": [
+        {
+          "id": 3,
+          "createTime": "2021-04-10T17:07:44.777+00:00",
+          "updateTime": null,
+          "type": "string",
+          "operation": "EQ",
+          "tag": "tagStr2",
+          "value": "water",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/3"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/3"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "createTime": "2021-04-10T17:07:44.779+00:00",
+          "updateTime": null,
+          "type": "long",
+          "operation": "GTE",
+          "tag": "tag2",
+          "value": "999999999999999",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/4"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/4"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/groups/3"
+    }
+  }
+}
+
+```
+
+
+# Delete Predicate from Group
+
+
+# Add Predicate to Group
+
+
 # Get Group by Id
 get the complete definition for a group id
 
