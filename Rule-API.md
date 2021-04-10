@@ -7,7 +7,7 @@ If you require to add/remove a group, then refor to the Group API
 **URI:**/rules/
 **Method:**POST
 **Headers:* application/json
-
+```
           {
             "name":"Rule_2",
             "priority":1,
@@ -51,14 +51,19 @@ If you require to add/remove a group, then refor to the Group API
        ]
      }
    }
-
+```
 
 
 ## Delete
 
 ## Get Rule by ID
 
-    {
+**URI:**/rules/{id}
+**Method:**GET
+**Headers:* Accept:application/json
+
+```
+{
   "id": 1,
   "name": "Rule_1",
   "priority": 1,
@@ -182,6 +187,32 @@ If you require to add/remove a group, then refor to the Group API
     }
   }
 }
-
-
+```
 ## Get All Rules
+
+**URI:**/rules/{id}
+**Method:**GET
+**Headers:* Accept:application/json
+
+
+
+```
+{
+  "_embedded": {
+    "simpleRuleDtoList": [
+      {
+        "id": 1,
+        "name": "Rule_1",
+        "priority": 1,
+        "actions": null,
+        "_links": {
+          "self": {
+            "href": "http://localhost:8080/rules/1"
+          }
+        }
+      }
+    ]
+  }
+}
+
+```
