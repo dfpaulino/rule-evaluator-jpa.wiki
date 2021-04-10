@@ -4,8 +4,8 @@ If you require to update a predicate then you can update the predicate refer to 
 If you require to add/remove a group, then refer to the Group API
 
 [Create](#Create)
-[Get Rule by Id](## Get Rule by ID)
-[Delete Rule](##Delete)
+[Get Rule by Id](#Get Rule by ID)
+[Delete Rule](#Delete)
 
 
 
