@@ -9,6 +9,10 @@ or use the Swagger UI to view all API available
 
 Bellow We provide some payload examples for each APi
 
+For the supported types and Operations  Logical Operations Please consult the Wiki page of the core component
+
+[https://github.com/dfpaulino/ruleEvaluatorService](https://github.com/dfpaulino/ruleEvaluatorService)
+
 # create/update rules
 ## Get Create Delete rules
 [Rule API](https://github.com/dfpaulino/rule-evaluator-jpa/wiki/Rule-API)
