@@ -58,4 +58,130 @@ If you require to add/remove a group, then refor to the Group API
 
 ## Get Rule by ID
 
+    {
+  "id": 1,
+  "name": "Rule_1",
+  "priority": 1,
+  "group": {
+    "logicalOperation": "OR",
+    "groups": {
+      "_embedded": {
+        "groupCompositeRepresentationModelList": [
+          {
+            "logicalOperation": "AND",
+            "groups": {},
+            "predicates": {
+              "_embedded": {
+                "predicateLeafList": [
+                  {
+                    "id": 1,
+                    "createTime": "2021-04-10T17:07:44.764+00:00",
+                    "updateTime": null,
+                    "type": "string",
+                    "operation": "CONTAINS",
+                    "tag": "tagStr",
+                    "value": "spring",
+                    "_links": {
+                      "self": {
+                        "href": "http://localhost:8080/predicates/1"
+                      },
+                      "deletePredicate": {
+                        "href": "http://localhost:8080/groups/2/predicate/1"
+                      }
+                    }
+                  },
+                  {
+                    "id": 2,
+                    "createTime": "2021-04-10T17:07:44.768+00:00",
+                    "updateTime": null,
+                    "type": "integer",
+                    "operation": "EQ",
+                    "tag": "tag",
+                    "value": "123",
+                    "_links": {
+                      "self": {
+                        "href": "http://localhost:8080/predicates/2"
+                      },
+                      "deletePredicate": {
+                        "href": "http://localhost:8080/groups/2/predicate/2"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "_links": {
+              "self": {
+                "href": "http://localhost:8080/groups/2"
+              },
+              "deleteChildGroup": {
+                "href": "http://localhost:8080/groups/1/group/2"
+              }
+            }
+          },
+          {
+            "logicalOperation": "AND",
+            "groups": {},
+            "predicates": {
+              "_embedded": {
+                "predicateLeafList": [
+                  {
+                    "id": 3,
+                    "createTime": "2021-04-10T17:07:44.777+00:00",
+                    "updateTime": null,
+                    "type": "string",
+                    "operation": "EQ",
+                    "tag": "tagStr2",
+                    "value": "water",
+                    "_links": {
+                      "self": {
+                        "href": "http://localhost:8080/predicates/3"
+                      },
+                      "deletePredicate": {
+                        "href": "http://localhost:8080/groups/3/predicate/3"
+                      }
+                    }
+                  },
+                  {
+                    "id": 4,
+                    "createTime": "2021-04-10T17:07:44.779+00:00",
+                    "updateTime": null,
+                    "type": "long",
+                    "operation": "GTE",
+                    "tag": "tag2",
+                    "value": "999999999999999",
+                    "_links": {
+                      "self": {
+                        "href": "http://localhost:8080/predicates/4"
+                      },
+                      "deletePredicate": {
+                        "href": "http://localhost:8080/groups/3/predicate/4"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "_links": {
+              "self": {
+                "href": "http://localhost:8080/groups/3"
+              },
+              "deleteChildGroup": {
+                "href": "http://localhost:8080/groups/1/group/3"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "predicates": {},
+    "_links": {
+      "self": {
+        "href": "http://localhost:8080/groups/1"
+      }
+    }
+  }
+}
+
+
 ## Get All Rules
