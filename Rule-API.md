@@ -4,8 +4,12 @@ If you require to update a predicate then you can update the predicate refer to 
 If you require to add/remove a group, then refer to the Group API
 
 [Create](#Create)
-[Get Rule by Id](#Get Rule by ID)
+
 [Delete Rule](#Delete)
+
+[Get Rule by Id](#GetRuleByID)
+
+[Get All Rules](#GetAllRules)
 
 
 
@@ -71,7 +75,7 @@ If you require to add/remove a group, then refer to the Group API
 
 
 
-## Get Rule by ID
+## GetRuleByID
 
 **URI:**/rules/{id}
 **Method:**GET
@@ -207,7 +211,7 @@ If you require to add/remove a group, then refer to the Group API
 
 
 
-## Get All Rules
+## GetAllRules
 
 **URI:**/rules
 **Method:**GET
