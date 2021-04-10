@@ -7,6 +7,8 @@ If you require to add/remove a group, then refor to the Group API
 **URI:**/rules/
 **Method:**POST
 **Headers:* application/json
+**Request Body:**
+
 ```
           {
             "name":"Rule_2",
@@ -56,12 +58,20 @@ If you require to add/remove a group, then refor to the Group API
 
 ## Delete
 
+**URI:**/rules/{id}
+**Method:**DELETE
+
+
+
+
+
 ## Get Rule by ID
 
 **URI:**/rules/{id}
 **Method:**GET
 **Headers:* Accept:application/json
 
+**Response Body**
 ```
 {
   "id": 1,
@@ -188,13 +198,14 @@ If you require to add/remove a group, then refor to the Group API
   }
 }
 ```
+
+
+
 ## Get All Rules
 
-**URI:**/rules/{id}
+**URI:**/rules
 **Method:**GET
 **Headers:* Accept:application/json
-
-
 
 ```
 {
