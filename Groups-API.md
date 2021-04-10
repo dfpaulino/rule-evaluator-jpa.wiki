@@ -1,6 +1,119 @@
 # Add Group to parent group
 add a group to the groupList of an already existent group (parent)
 
+**Request Body**
+
+
+```
+{
+	"logicalOperation":"AND",
+	"predicateLeaves":[
+		{
+		"type":"integer",
+		"operation":"EQ",
+		"tag":"age",
+		"value":"40"
+		}
+		
+		]
+}
+```
+
+**Response body**
+The response body will contail the full structure of the parent group (after the update)
+```
+{
+  "logicalOperation": "AND",
+  "groups": {
+    "_embedded": {
+      "groupCompositeRepresentationModelList": [
+        {
+          "logicalOperation": "AND",
+          "groups": {},
+          "predicates": {
+            "_embedded": {
+              "predicateLeafList": [
+                {
+                  "id": 5,
+                  "createTime": "2021-04-10T17:55:22.708+00:00",
+                  "updateTime": null,
+                  "type": "integer",
+                  "operation": "EQ",
+                  "tag": "age",
+                  "value": "40",
+                  "_links": {
+                    "self": {
+                      "href": "http://localhost:8080/predicates/0"
+                    },
+                    "deletePredicate": {
+                      "href": "http://localhost:8080/groups/0/predicate/0"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/groups/0"
+            },
+            "deleteChildGroup": {
+              "href": "http://localhost:8080/groups/3/group/0"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "predicates": {
+    "_embedded": {
+      "predicateLeafList": [
+        {
+          "id": 3,
+          "createTime": "2021-04-10T17:07:44.777+00:00",
+          "updateTime": null,
+          "type": "string",
+          "operation": "EQ",
+          "tag": "tagStr2",
+          "value": "water",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/3"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/3"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "createTime": "2021-04-10T17:07:44.779+00:00",
+          "updateTime": null,
+          "type": "long",
+          "operation": "GTE",
+          "tag": "tag2",
+          "value": "999999999999999",
+          "_links": {
+            "self": {
+              "href": "http://localhost:8080/predicates/4"
+            },
+            "deletePredicate": {
+              "href": "http://localhost:8080/groups/3/predicate/4"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/groups/3"
+    }
+  }
+}
+
+```
+
 # Delete child group
 delete a group from the groupList of an already existent group (parent)
 
