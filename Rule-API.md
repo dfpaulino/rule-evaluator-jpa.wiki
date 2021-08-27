@@ -23,6 +23,7 @@ If you require to add/remove a group, then refer to the Group API
           {
             "name":"Rule_2",
             "priority":1,
+            "filter":"some filter name"
             "groupComposite":{
               "logicalOperation":"OR",
               "groupComposites":[
