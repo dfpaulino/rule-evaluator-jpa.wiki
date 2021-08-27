@@ -88,6 +88,7 @@ If you require to add/remove a group, then refer to the Group API
   "id": 1,
   "name": "Rule_1",
   "priority": 1,
+  "filter" : "some filter name"
   "group": {
     "logicalOperation": "OR",
     "groups": {
