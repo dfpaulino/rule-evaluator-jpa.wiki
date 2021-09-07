@@ -106,7 +106,39 @@ If you require to add/remove a group, then refer to the Group API
   "id": 1,
   "name": "Rule_1",
   "priority": 1,
-  "filter" : "some filter name"
+  "filter" : "some filter name",
+    "actions": {
+        "_embedded": {
+            "actionList": [
+                {
+                    "id": 1,
+                    "createTime": "2021-09-07T20:25:59.000+00:00",
+                    "updateTime": null,
+                    "type": "SMS",
+                    "data": "message SMS",
+                    "priority": 1,
+                    "_links": {
+                        "delete": {
+                            "href": "http://localhost:8080/rules/1/action/1"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "createTime": "2021-09-07T20:25:59.000+00:00",
+                    "updateTime": null,
+                    "type": "EMAIL",
+                    "data": "message EMAIL",
+                    "priority": 2,
+                    "_links": {
+                        "delete": {
+                            "href": "http://localhost:8080/rules/1/action/2"
+                        }
+                    }
+                }
+            ]
+        }
+    },
   "group": {
     "logicalOperation": "OR",
     "groups": {
