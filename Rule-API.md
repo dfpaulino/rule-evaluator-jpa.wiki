@@ -261,8 +261,11 @@ If you require to add/remove a group, then refer to the Group API
 ## AddActionToRule
 
 **URI:**/rules/{id}/action
+
 **Method:**PUT
-**Headers:* application/json
+
+**Headers:* Content-Type:application/json
+
 **Request Body:**
 
 ```
@@ -276,6 +279,8 @@ If you require to add/remove a group, then refer to the Group API
 ## DeleteActionFromRule
 
 **URI:**/rules/{id}/action/{actionId}
+
 **Method:**delete
+
 **Headers:* application/json
 
