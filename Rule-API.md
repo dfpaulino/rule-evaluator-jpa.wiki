@@ -23,7 +23,19 @@ If you require to add/remove a group, then refer to the Group API
           {
             "name":"Rule_2",
             "priority":1,
-            "filter":"some filter name"
+            "filter":"some filter name",
+            "actions":[
+                {
+                    "type":"SMS",
+                    "data":"send SMS",
+                    "priority":1
+                },
+                {
+                    "type":"EMAIL",
+                    "data":"send EMAIL",
+                    "priority":2
+                }
+            ],
             "groupComposite":{
               "logicalOperation":"OR",
               "groupComposites":[
