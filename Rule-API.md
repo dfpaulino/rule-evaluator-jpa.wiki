@@ -12,6 +12,7 @@ If you require to add/remove a group, then refer to the Group API
 [Get All Rules](#GetAllRules)
 
 [Add Action to Rule](#AddActionToRule)
+
 [Delete actions](#DeleteActionFromRule)
 
 
@@ -257,7 +258,7 @@ If you require to add/remove a group, then refer to the Group API
 
 ```
 
-## AddActionsToRule
+## AddActionToRule
 
 **URI:**/rules/{id}/action
 **Method:**PUT
