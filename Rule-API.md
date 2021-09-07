@@ -11,6 +11,11 @@ If you require to add/remove a group, then refer to the Group API
 
 [Get All Rules](#GetAllRules)
 
+[Add Action to Rule](#AddActionToRule)
+[Delete actions](#DeleteActionFromRule)
+
+
+
 
 
 ## Create 
@@ -251,3 +256,25 @@ If you require to add/remove a group, then refer to the Group API
 }
 
 ```
+
+## AddActionsToRule
+
+**URI:**/rules/{id}/action
+**Method:**PUT
+**Headers:* application/json
+**Request Body:**
+
+```
+   {
+    "type":"LIGHT",
+    "data":"blink",
+    "priority":1
+   }
+```
+
+## DeleteActionFromRule
+
+**URI:**/rules/{id}/action/{actionId}
+**Method:**delete
+**Headers:* application/json
+
